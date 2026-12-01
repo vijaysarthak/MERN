@@ -30,7 +30,7 @@ Open the local URL printed in the terminal.
 
 ## Expected output
 - **lab-program:** The page shows the heading "MCA Student Directory" and two student cards, each with a name, course and semester.
-- **demo-studenthub:** The page shows a sidebar, a welcome banner, four stat cards (total, MCA, BCA, unique skills) and a grid of six students. Searching or filtering updates the grid and the "Showing X of Y" count. "View Profile" opens a modal, and "+ Add Demo Student" adds a card and updates the stats.
+- **demo-studenthub:** The page shows a sidebar, a welcome banner, four stat cards (total, MCA, BCA, unique skills) and a grid of six students. Searching or filtering updates the grid and the "Showing X of Y" count. "View Profile" opens a modal, and "+ Add Demo Student" opens a form for entering student details; saving adds the student and updates the stats. The Academic Records page lists students and opens their records, while Settings updates the academic year shown in the header.
 
 ## Concepts used
 JSX expressions `{}`, functional components, props (including object and callback props), `key` in lists, `useState`, and conditional rendering with `&&`.
