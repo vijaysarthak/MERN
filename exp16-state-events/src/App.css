@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fb; }
+.container { max-width: 850px; margin: 40px auto; padding: 24px; background: white; }
+.task-form, .summary, .task-list li, nav { display: flex; gap: 12px; align-items: center; }
+.task-form input { flex: 1; }
+input, select, button { padding: 10px; }
+.task-list { padding: 0; list-style: none; }
+.task-list li { justify-content: space-between; padding: 12px; border-bottom: 1px solid #ddd; }
+.done { text-decoration: line-through; color: #777; }
+.summary { justify-content: space-around; margin: 20px 0; padding: 12px; background: #eef2ff; }
