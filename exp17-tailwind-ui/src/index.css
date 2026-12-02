@@ -1,2 +1,24 @@
 /* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Roboto+Mono:wght@600&display=swap');
 @import "tailwindcss";
+
+:root { font-family: "Manrope", sans-serif; background: #edf2ed; }
+body { min-height: 100vh; background:
+  radial-gradient(circle at 12% 10%, rgba(16, 185, 129, .12), transparent 22rem),
+  radial-gradient(circle at 92% 30%, rgba(14, 116, 144, .10), transparent 20rem),
+  #edf2ed; }
+header.bg-slate-900 { background: #102820 !important; border-bottom: 4px solid #9de46b; }
+header.bg-slate-900 a { letter-spacing: -.03em; }
+header.bg-slate-900 a span { color: #9de46b !important; }
+#overview { border-left: 5px solid #34a46c; padding-left: 20px; }
+#overview p { color: #25825a !important; }
+#overview h1 { color: #102820; letter-spacing: -.04em; }
+main article, #projects > div:last-child { border-radius: 18px !important; border-color: #ccd8d1 !important;
+  box-shadow: 0 14px 35px rgba(30, 70, 52, .08); }
+main article { position: relative; overflow: hidden; }
+main article::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px;
+  background: linear-gradient(90deg, #34a46c, #8acb55); }
+main section button, #projects button { border-radius: 10px !important; }
+#projects button { background: #176b4a !important; }
+table thead { background: #eaf1ec !important; }
+table tbody tr:hover { background: #f4f8f5 !important; }

@@ -1,9 +1,43 @@
-body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fb; }
-.container { max-width: 850px; margin: 40px auto; padding: 24px; background: white; }
-.task-form, .summary, .task-list li, nav { display: flex; gap: 12px; align-items: center; }
-.task-form input { flex: 1; }
-input, select, button { padding: 10px; }
-.task-list { padding: 0; list-style: none; }
-.task-list li { justify-content: space-between; padding: 12px; border-bottom: 1px solid #ddd; }
-.done { text-decoration: line-through; color: #777; }
-.summary { justify-content: space-around; margin: 20px 0; padding: 12px; background: #eef2ff; }
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Manrope:wght@500;700;800&display=swap');
+:root { font-family: "Manrope", sans-serif; color: #17253d; background: #dce7df; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background:
+  linear-gradient(rgba(23,37,61,.05) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(23,37,61,.05) 1px, transparent 1px),
+  #dce7df;
+  background-size: 24px 24px; }
+button, input, select { font: inherit; }
+.container { width: min(860px, calc(100% - 32px)); margin: 48px auto; padding: 28px;
+  background: #fffef8; border: 2px solid #17253d; border-radius: 18px;
+  box-shadow: 10px 10px 0 #17253d; }
+.container h1 { margin: 0 0 22px; font-size: clamp(28px, 5vw, 46px); letter-spacing: -2px; }
+.task-form { display: grid; grid-template-columns: 1fr 145px auto; gap: 10px; }
+.task-form input, .task-form select { width: 100%; min-height: 48px; border: 1.5px solid #17253d;
+  border-radius: 8px; background: white; padding: 10px 12px; }
+.task-form input:focus, .task-form select:focus { outline: 4px solid #98c6ad; border-color: #17253d; }
+.task-form button, nav button { border: 1.5px solid #17253d; border-radius: 8px; background: #ffcd58;
+  color: #17253d; padding: 11px 15px; font-weight: 800; cursor: pointer;
+  box-shadow: 3px 3px 0 #17253d; transition: .15s ease; }
+.task-form button:hover, nav button:hover { transform: translate(-1px,-1px); box-shadow: 5px 5px 0 #17253d; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0; }
+.summary span { border: 1.5px solid #17253d; border-radius: 10px; padding: 14px;
+  background: #edf4f0; font-family: "DM Mono", monospace; font-size: 13px; }
+.summary span:nth-child(2) { background: #ffe9a8; }
+.summary span:nth-child(3) { background: #cce5d7; }
+nav { display: flex; gap: 9px; }
+nav button { background: white; box-shadow: none; }
+nav button[aria-pressed="true"] { background: #17253d; color: white; }
+.task-list { list-style: none; padding: 0; margin: 18px 0 0; }
+.task-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 15px 4px; border-bottom: 1.5px dashed #9babb0; }
+.task-list label { display: flex; align-items: center; gap: 10px; }
+.task-list input { width: 18px; height: 18px; accent-color: #447b62; }
+.task-list button { border: 0; border-radius: 7px; background: #f7d9d5; color: #8d2f25;
+  padding: 9px 11px; cursor: pointer; font-weight: 800; }
+.done { text-decoration: line-through; color: #7c8794; }
+@media (max-width: 620px) {
+  .container { margin: 20px auto; padding: 18px; box-shadow: 6px 6px 0 #17253d; }
+  .task-form { grid-template-columns: 1fr; }
+  .summary { grid-template-columns: 1fr; }
+  .task-list li { align-items: flex-start; }
+}

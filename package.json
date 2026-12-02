@@ -1,0 +1,14 @@
+{
+  "name": "mern-fullstack-lab",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix exp15-react-jsx-components-props/demo-studenthub && npm install --prefix exp16-state-events && npm install --prefix exp17-tailwind-ui && npm install --prefix exp18-food-delivery && npm install --prefix exp19-mern-todo/client && npm install --prefix exp19-mern-todo/server",
+    "build:all": "npm run build --prefix exp15-react-jsx-components-props/demo-studenthub && npm run build --prefix exp16-state-events && npm run build --prefix exp17-tailwind-ui && npm run build --prefix exp18-food-delivery && npm run build --prefix exp19-mern-todo/client",
+    "dev:15": "npm run dev --prefix exp15-react-jsx-components-props/demo-studenthub",
+    "dev:16": "npm run dev --prefix exp16-state-events",
+    "dev:17": "npm run dev --prefix exp17-tailwind-ui",
+    "dev:18": "npm run dev --prefix exp18-food-delivery",
+    "dev:19-api": "npm run dev --prefix exp19-mern-todo/server",
+    "dev:19": "npm run dev --prefix exp19-mern-todo/client"
+  }
+}

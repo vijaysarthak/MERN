@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import "./App.css";
 
 const API = "http://localhost:5000/api";
@@ -12,7 +12,7 @@ export default function App() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  async function request(path, options = {}) {
+  const request = useCallback(async (path, options = {}) => {
     const response = await fetch(`${API}${path}`, {
       ...options,
       headers: {
@@ -24,14 +24,14 @@ export default function App() {
     const data = await response.json();
     if (!response.ok) throw new Error(data.message || "Request failed");
     return data;
-  }
+  }, [token]);
 
   useEffect(() => {
     if (!token) return;
     request("/tasks")
       .then(setTasks)
       .catch(err => { setError(err.message); if (err.message.includes("token")) logout(); });
-  }, [token]);
+  }, [token, request]);
 
   function logout() {
     localStorage.removeItem("token");

@@ -41,6 +41,19 @@ npm install
 npm run dev                  # open the URL shown (usually http://localhost:5173)
 ```
 
+### Run all projects from the repository root
+
+```bash
+npm run install:all
+npm run build:all
+npm run dev:15              # StudentHub
+npm run dev:16              # State and events
+npm run dev:17              # Tailwind dashboard
+npm run dev:18              # Food delivery
+npm run dev:19-api          # MERN API on port 5000
+npm run dev:19              # MERN React client
+```
+
 Experiment 19 needs the API server and the client running together. See [`exp19-mern-todo/README.md`](exp19-mern-todo/README.md).
 
 ## Notes
